@@ -1,1 +1,161 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MGFIVE - HVPED</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101820;color:white;font-family:Arial;overflow:hidden}
+header{height:65px;background:#111;padding:10px 15px;display:flex;align-items:center;justify-content:space-between}
+h1{margin:0;color:#fff;font-size:25px}
+h1 span{color:#e52b35}
+small{color:#aaa}
+canvas{display:block;width:100%;height:calc(100dvh - 65px);background:#526b48;touch-action:none}
+#controls{position:fixed;bottom:25px;left:20px;display:grid;grid-template-columns:48px 48px 48px;gap:5px}
+button{background:#182b3ddd;color:white;border:1px solid #ffffff66;border-radius:12px;font-size:22px;width:48px;height:48px}
+#up{grid-column:2}#left{grid-column:1}#down{grid-column:2}#right{grid-column:3}
+#info{position:fixed;top:75px;left:12px;background:#101820cc;padding:10px;border-radius:8px;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<div><h1>MG<span>FIVE</span></h1><small>HVPED • REPÚBLICA DOMINICANA 🇩🇴</small></div>
+<div>VIDA: <span id="life">100</span></div>
+</header>
+<div id="info">CIUDAD DOMINICANA<br>Explora el mundo abierto</div>
+<canvas id="game"></canvas>
+<div id="controls">
+<button id="up">▲</button>
+<button id="left">◀</button>
+<button id="down">▼</button>
+<button id="right">▶</button>
+</div>
+<script>
+const canvas=document.getElementById("game");
+const ctx=canvas.getContext("2d");
+function resize(){
+canvas.width=innerWidth*devicePixelRatio;
+canvas.height=(innerHeight-65)*devicePixelRatio;
+ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+}
+resize();addEventListener("resize",resize);
+
+const world={w:2400,h:2400};
+const player={x:1200,y:1200,s:20,speed:3};
+let keys={};
+let camera={x:0,y:0};
+
+const buildings=[];
+for(let x=100;x<2300;x+=190){
+for(let y=100;y<2300;y+=190){
+buildings.push({x:x+Math.random()*35,y:y+Math.random()*35,w:90+Math.random()*35,h:85+Math.random()*35});
+}}
+const cars=[
+{x:1150,y:1100,c:"#e52b35"},
+{x:1300,y:1250,c:"#eeeeee"},
+{x:900,y:900,c:"#171717"},
+{x:1500,y:1400,c:"#e7b52d"}
+];
+
+function draw(){
+const w=innerWidth,h=innerHeight-65;
+ctx.clearRect(0,0,w,h);
+camera.x=player.x-w/2;
+camera.y=player.y-h/2;
+ctx.save();
+ctx.translate(-camera.x,-camera.y);
+
+// Terreno
+ctx.fillStyle="#637e4d";
+ctx.fillRect(0,0,world.w,world.h);
+
+// Calles
+ctx.fillStyle="#333b40";
+for(let x=0;x<world.w;x+=190)ctx.fillRect(x,0,65,world.h);
+for(let y=0;y<world.h;y+=190)ctx.fillRect(0,y,world.w,65);
+
+// Líneas de las calles
+ctx.strokeStyle="#d5c78b";
+ctx.setLineDash([20,20]);
+ctx.lineWidth=2;
+for(let x=32;x<world.w;x+=190){
+ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,world.h);ctx.stroke();
+}
+for(let y=32;y<world.h;y+=190){
+ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(world.w,y);ctx.stroke();
+}
+ctx.setLineDash([]);
+
+// Edificios
+buildings.forEach(b=>{
+ctx.fillStyle="#252d32";
+ctx.fillRect(b.x+5,b.y+7,b.w,b.h);
+ctx.fillStyle="#b7a58a";
+ctx.fillRect(b.x,b.y,b.w,b.h);
+ctx.fillStyle="#53616a";
+ctx.fillRect(b.x+8,b.y+8,b.w-16,b.h-16);
+ctx.fillStyle="#d8d2ba";
+for(let xx=b.x+15;xx<b.x+b.w-10;xx+=27){
+for(let yy=b.y+15;yy<b.y+b.h-10;yy+=27){
+ctx.fillRect(xx,yy,12,12);
+}}
+});
+
+// Árboles
+for(let i=0;i<100;i++){
+let x=(i*173)%world.w,y=(i*239)%world.h;
+ctx.fillStyle="#244b2b";
+ctx.beginPath();ctx.arc(x,y,13,0,Math.PI*2);ctx.fill();
+}
+
+// Vehículos
+cars.forEach(c=>{
+ctx.fillStyle=c.c;
+ctx.fillRect(c.x,c.y,42,23);
+ctx.fillStyle="#9ec4d0";
+ctx.fillRect(c.x+8,c.y+4,13,15);
+});
+
+// Personaje
+ctx.fillStyle="#171717";
+ctx.fillRect(player.x-9,player.y+9,18,15);
+ctx.fillStyle="#f0bd91";
+ctx.beginPath();ctx.arc(player.x,player.y,10,0,Math.PI*2);ctx.fill();
+ctx.fillStyle="#e52b35";
+ctx.fillRect(player.x-10,player.y+3,20,12);
+ctx.restore();
+
+requestAnimationFrame(draw);
+}
+
+function move(){
+let dx=0,dy=0;
+if(keys.up)dy--;
+if(keys.down)dy++;
+if(keys.left)dx--;
+if(keys.right)dx++;
+if(dx&&dy){dx*=.707;dy*=.707}
+player.x=Math.max(20,Math.min(world.w-20,player.x+dx*player.speed));
+player.y=Math.max(20,Math.min(world.h-20,player.y+dy*player.speed));
+requestAnimationFrame(move);
+}
+["up","down","left","right"].forEach(k=>{
+let b=document.getElementById(k);
+b.onpointerdown=e=>{e.preventDefault();keys[k]=true};
+b.onpointerup=b.onpointerleave=b.onpointercancel=()=>keys[k]=false;
+});
+addEventListener("keydown",e=>{
+let k={ArrowUp:"up",w:"up",ArrowDown:"down",s:"down",ArrowLeft:"left",a:"left",ArrowRight:"right",d:"right"}[e.key];
+if(k)keys[k]=true;
+});
+addEventListener("keyup",e=>{
+let k={ArrowUp:"up",w:"up",ArrowDown:"down",s:"down",ArrowLeft:"left",a:"left",ArrowRight:"right",d:"right"}[e.key];
+if(k)keys[k]=false;
+});
+move();draw();
+</script>
+</body>
+</html>
+
