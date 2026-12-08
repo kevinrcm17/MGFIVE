@@ -112,7 +112,7 @@ class SistemaNPCsYPolicia:
     def __init__(self):
         # Personajes fijos y vecinos con rutinas en Sabana Perdida
         self.npcs = [
-            NPC("Ceky", 865, 345, (195, 45, 45), gorra=True),
+            NPC("Cek", 865, 345, (195, 45, 45), gorra=True),
             NPC("Abrah", 925, 345, (45, 155, 95), gorra=True),
             NPC("Colmadero", 605, 1200, (220, 150, 45), gorra=False),
             NPC(
