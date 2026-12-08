@@ -241,9 +241,11 @@ Expresiones proporcionadas por Mynor:
 
 **Etapa 5:** Completar la historia del Capítulo 1 y siguientes (Ceky, Abrah, Kim y su familia).
 
-**Etapa 6:** Desarrollar multijugador online y modo Battle Royale.
+**Etapa 6:** Desarrollar los sistemas principales y el multijugador online para la primera etapa de plataformas (PC, PlayStation y Xbox).
 
-**Etapa 7:** Migrar a gráficos 3D realistas con hardware moderno y optimizar para PC, móviles y consolas.
+**Etapa 7:** Migrar la experiencia definitiva a gráficos 3D realistas con hardware moderno y preparar el lanzamiento de PC, PlayStation y Xbox como primera etapa.
+
+**Etapa 8:** Desarrollar la adaptación para Android y iPhone. Esta etapa móvil incluirá el modo Battle Royale previsto y se optimizará para las capacidades de esos dispositivos.
 
 ---
 
