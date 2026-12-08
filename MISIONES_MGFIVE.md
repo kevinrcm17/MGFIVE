@@ -39,7 +39,7 @@ No todas las misiones serán de violencia. También habrá fiestas, romance, car
 
 El jugador comienza controlando a Mynor en Sabana Perdida.
 
-Es un día normal. Mynor está en su casa y recibe mensajes de sus amigos Ceky y Abrah.
+Es un día normal. Mynor está en su casa y recibe mensajes de sus amigos Cek y Abrah.
 
 La ciudad está activa: motores circulando, carros, música, colmados y personas caminando por las calles.
 
@@ -59,19 +59,19 @@ Actividades:
 - Salir a la calle.
 - Explorar los alrededores.
 
-Al terminar, Mynor recibe un mensaje de Ceky.
+Al terminar, Mynor recibe un mensaje de Cek.
 
 ## MISIÓN 2: ¿KLOK, DÓNDE TÚ ESTÁS?
 
-**Personajes:** Mynor y Ceky.
+**Personajes:** Mynor y Cek.
 
-Ceky llama a Mynor:
+Cek llama a Mynor:
 
-**Ceky:** «Klok, ¿dónde tú estás?»
+**Cek:** «Klok, ¿dónde tú estás?»
 
 **Mynor:** «Aquí en casa, ¿qué lo que?»
 
-**Ceky:** «Baja pa' acá, que tamo' por el bloque».
+**Cek:** «Baja pa' acá, que tamo' por el bloque».
 
 **Mynor:** «Dale, ahora caigo».
 
@@ -81,9 +81,9 @@ El jugador podrá ir caminando o utilizar su motor.
 
 ## MISIÓN 3: LLEGÓ ABRAH
 
-**Personajes:** Mynor, Ceky y Abrah.
+**Personajes:** Mynor, Cek y Abrah.
 
-Cuando Mynor llega, encuentra a Ceky compartiendo. Poco después aparece Abrah en su motor.
+Cuando Mynor llega, encuentra a Cek compartiendo. Poco después aparece Abrah en su motor.
 
 Los tres comienzan a hablar, a relajarse y a hacerse bromas.
 
@@ -93,7 +93,7 @@ Esta misión presenta la personalidad y la confianza que existe entre los tres.
 
 ## MISIÓN 4: UNA VUELTA POR EL DISTRITO
 
-**Personajes:** Mynor, Ceky y Abrah.
+**Personajes:** Mynor, Cek y Abrah.
 
 Los tres deciden salir a recorrer las calles en sus motores.
 
@@ -111,7 +111,7 @@ El jugador comienza a conocer la ciudad y sus posibilidades de exploración.
 
 ## MISIÓN 5: EL PRIMER TETEO
 
-Ceky recibe una invitación para una fiesta y propone que los tres vayan.
+Cek recibe una invitación para una fiesta y propone que los tres vayan.
 
 Mynor acepta y Abrah también se anima.
 
@@ -140,7 +140,7 @@ Esta llamada será una introducción a los acontecimientos del siguiente capítu
 
 ## MISIÓN 7: MISIÓN CUMPLIDA, PAI
 
-**Personajes:** Mynor, Ceky y Abrah.
+**Personajes:** Mynor, Cek y Abrah.
 
 **Ubicación:** Sabana Perdida y Los Mina.
 
@@ -148,17 +148,17 @@ Esta llamada será una introducción a los acontecimientos del siguiente capítu
 
 ### ESCENA 1: LA LLAMADA DE CEK
 
-Mynor está tranquilo cuando recibe una llamada de Ceky.
+Mynor está tranquilo cuando recibe una llamada de Cek.
 
-**Ceky:** «Klok, ¿en qué tú tá?»
+**Cek:** «Klok, ¿en qué tú tá?»
 
 **Mynor:** «Na, aquí achochao, klok».
 
-**Ceky:** «Hay una vuelta. Pasa a buscar algo aquí; te explico después».
+**Cek:** «Hay una vuelta. Pasa a buscar algo aquí; te explico después».
 
 **Mynor:** «Dale, ahora paso».
 
-Mynor llega donde Ceky, conversan y recibe un paquete cuyo contenido no se revela todavía.
+Mynor llega donde Cek, conversan y recibe un paquete cuyo contenido no se revela todavía.
 
 El jugador siente curiosidad porsaber qué contiene y qué sucederá después.
 
@@ -184,13 +184,13 @@ El jugador vive una secuencia cinematográfica de acción en la que debe consegu
 
 ### ESCENA 4: EL REGRESO DONDE CEK
 
-Después de conseguir salir de allí, Mynor y Abrah regresan donde Ceky.
+Después de conseguir salir de allí, Mynor y Abrah regresan donde Cek.
 
 Mynor llega y le dice:
 
 **Mynor:** «Misión cumplida, pai. JAJAJA».
 
-Abrah comienza a contarle a Ceky todo lo que pasó durante la vuelta.
+Abrah comienza a contarle a Cek todo lo que pasó durante la vuelta.
 
 **Abrah:** «¡Mierda, el loco mío eh un piloto de verdad!».
 
@@ -200,13 +200,13 @@ Los tres terminan hablando, riéndose y haciendo chercha sobre lo sucedido.
 
 ### OBJETIVOS DE LA MISIÓN
 
-- Recibir la llamada de Ceky.
+- Recibir la llamada de Cek.
 - Ir a buscar el paquete.
 - Recoger a Abrah.
 - Llegar al punto de entrega en Los Mina.
 - Superar el encuentro inesperado.
-- Regresar donde Ceky.
-- Contarle a Ceky lo ocurrido.
+- Regresar donde Cek.
+- Contarle a Cek lo ocurrido.
 
 ### CARACTERÍSTICAS ESPECIALES
 
@@ -215,7 +215,7 @@ Los tres terminan hablando, riéndose y haciendo chercha sobre lo sucedido.
 - Reacciones de los personajes durante el viaje.
 - Secuencia cinematográfica de acción.
 - Suspenso antes de la entrega.
-- Conversación final con Ceky.
+- Conversación final con Cek.
 - La amistad entre los tres se refleja en sus bromas y confianza.
 
 ---
