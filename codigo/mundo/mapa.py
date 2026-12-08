@@ -113,7 +113,9 @@ class MundoMGFIVE:
             pygame.draw.rect(pantalla, self.color_edificio, rect_pantalla)
             pygame.draw.rect(pantalla, self.color_borde, rect_pantalla, 2)
 
-        # Bloque del Coro (corregido: Ceky)
+        # Marcador provisional del Bloque del Coro en el prototipo 2D.
+        # La posición definitiva debe ajustarse usando la captura de mapa marcada por el creador.
+        # Estas coordenadas de prueba no sustituyen esa referencia geográfica.
         bloque_pantalla = pygame.Rect(
             self.bloque_coro.x - cam_x, self.bloque_coro.y - cam_y,
             self.bloque_coro.width, self.bloque_coro.height
