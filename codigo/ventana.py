@@ -54,7 +54,7 @@ cam_y = mynor.y - ALTO // 2
 
 def al_completar_mision():
     misiones.completar_actual(mynor, telefono)
-    estado.subir_amistad("Ceky", 5)
+    estado.subir_amistad("Cek", 5)
     estado.subir_amistad("Abrah", 5)
 
 ejecutando = True
