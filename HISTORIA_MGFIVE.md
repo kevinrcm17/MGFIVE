@@ -20,9 +20,9 @@ El jugador podrá recorrer libremente la zona, visitar el colmado, encontrarse c
 
 ## 3. La vida en el bloque
 
-Mynor suele compartir con Ceky, Abrah y otros panas.
+Mynor suele compartir con Cek, Abrah y otros panas.
 
-Hablan, se relajan, hacen chercha y se montan pila entre ellos. Ceky y Abrah tienen sus propias casas y sus motores.
+Hablan, se relajan, hacen chercha y se montan pila entre ellos. Cek y Abrah tienen sus propias casas y sus motores.
 
 Podrán surgir conversaciones, invitaciones a fiestas, discusiones y encuentros espontáneos mientras el jugador explora.
 
@@ -74,9 +74,9 @@ El apartamento tendrá sala, comedor, cocina, habitación, baño, balcón y esta
 
 Será un símbolo del progreso de Mynor y de la vida que ambos quieren construir.
 
-## 9. Las aventuras con Ceky y Abrah
+## 9. Las aventuras con Cek y Abrah
 
-Ceky y Abrah serán parte fundamental de la historia.
+Cek y Abrah serán parte fundamental de la historia.
 
 Los tres podrán salir en motores, recorrer distintos barrios, visitar fiestas, compartir en el colmado y vivir situaciones inesperadas.
 
@@ -86,7 +86,7 @@ La amistad entre los tres se mantiene durante toda la historia. Se aconsejan, se
 
 ## 10. Encuentros callejeros y enfrentamientos
 
-Mynor, Ceky y Abrah podrán encontrarse espontáneamente con otros grupos en diferentes calles y barrios.
+Mynor, Cek y Abrah podrán encontrarse espontáneamente con otros grupos en diferentes calles y barrios.
 
 Algunas personas podrán salir corriendo por miedo al grupo. Otras se quedarán y podrán producirse enfrentamientos.
 
@@ -111,7 +111,7 @@ La secuencia narrativa muestra:
 - Mynor detenido por los agentes.
 - Su traslado a la Fiscalía.
 - Su posterior traslado al Palacio de Justicia.
-- La preocupación de Ceky, Abrah y sus allegados.
+- La preocupación de Cek, Abrah y sus allegados.
 - El proceso judicial dentro de la historia.
 - La decisión de concederle libertad bajo fianza.
 - Mynor finalmente sale en libertad.
@@ -140,12 +140,12 @@ Pero esto no significa que Mynor abandone su barrio, sus amistades o su manera d
 
 Después de su arresto, Mynor sigue siendo el mismo joven que sus amigos conocen.
 
-Su vida con Ceky y Abrah continúa normalmente:
+Su vida con Cek y Abrah continúa normalmente:
 
 - Sigue saliendo de party y teteos.
 - Continúa compartiendo en el bloque.
 - Sigue montándose en motores y carros con sus panas.
-- Continúa haciendo chercha y montándose pila con Ceky y Abrah.
+- Continúa haciendo chercha y montándose pila con Cek y Abrah.
 - Puede conocer gente, salir de noche y disfrutar de la ciudad.
 - Mantiene su personalidad, su humor y su carácter.
 
@@ -169,7 +169,7 @@ MGFIVE debe permitir que el jugador tenga libertad para vivir la vida de Mynor.
 
 Después de dejar los atracos, el jugador podrá:
 
-- Salir con Ceky, Abrah y otros amigos.
+- Salir con Cek, Abrah y otros amigos.
 - Ir a fiestas, teteos y reuniones.
 - Recorrer los barrios y conocer diferentes lugares.
 - Conducir su Accord y utilizar su motor.
@@ -185,7 +185,7 @@ La relación con Kim será permanente dentro de la historia, pero no eliminará 
 
 La campaña incluirá misiones principales y secundarias.
 
-Las decisiones podrán afectar la relación con Kim, la amistad con Ceky y Abrah, la reputación de Mynor, sus conflictos, sus oportunidades y el desarrollo de la historia.
+Las decisiones podrán afectar la relación con Kim, la amistad con Cek y Abrah, la reputación de Mynor, sus conflictos, sus oportunidades y el desarrollo de la historia.
 
 ## 15. Estilo narrativo
 
@@ -200,7 +200,7 @@ La historia tendrá diálogos naturales, humor dominicano, momentos emotivos, si
 5. Las aventuras y los conflictos de la calle.
 6. El arresto y la salida bajo fianza.
 7. La decisión de dejar los atracos.
-8. La vida continúa con Ceky y Abrah.
+8. La vida continúa con Cek y Abrah.
 9. El progreso de Mynor y su nueva vida con Kim.
 10. El futuro de Mynor, Kim y sus amistades.
 
