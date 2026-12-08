@@ -8,7 +8,7 @@ class SistemaMisiones:
             {
                 "numero": 1,
                 "nombre": "Despertando en el barrio",
-                "objetivo": "Revisa tu teléfono [T] para ver qué dice Cek",
+                "objetivo": "Revisa tu teléfono [T] para ver qué dice Ceky",
                 "estado": "Activa",
                 "tipo": "telefono",
                 "objetivo_x": None,
@@ -26,9 +26,9 @@ class SistemaMisiones:
                 "objetivo_y": 355,
                 "recompensa": 500,
                 "dialogo": [
-                    ("Cek", "¡Klok Mynor! Llegaste rápido, ya Abrah viene bajando en su motor."),
+                    ("Ceky", "¡Klok Mynor! Llegaste rápido, ya Abrah viene bajando en su motor."),
                     ("Mynor", "Ah ya to frío y kloke, ¿cuál eh la vuelta de hoy?"),
-                    ("Cek", "Yo te digo ahora manito, deja que Abrah frene."),
+                    ("Ceky", "Yo te digo ahora manito, deja que Abrah frene."),
                     ("Abrah", "Klok Mynor, vamos a dar una vuelta primero pa' calentar los motores."),
                     ("Mynor", "Ese motor tuyo no corre JAJA pero vamos a darle."),
                     ("Abrah", "JAJA tú va a ve si corre o no.")
@@ -37,7 +37,7 @@ class SistemaMisiones:
             {
                 "numero": 3,
                 "nombre": "Llegó Abrah",
-                "objetivo": "Comparte con Cek y Abrah en el Bloque [E] antes de salir",
+                "objetivo": "Comparte con Ceky y Abrah en el Bloque [E] antes de salir",
                 "estado": "Bloqueada",
                 "tipo": "ubicacion",
                 "objetivo_x": 895,
@@ -46,7 +46,7 @@ class SistemaMisiones:
                 "dialogo": [
                     ("Abrah", "Er hueso, ¿y qué fue, le diste lima fue, Mynor?"),
                     ("Mynor", "JAJAJAJ."),
-                    ("Cek", "Arranquen adelante que vamos a dar una vuelta por la Av. Los Restauradores.")
+                    ("Ceky", "Arranquen adelante que vamos a dar una vuelta por la Av. Los Restauradores.")
                 ]
             },
             {
@@ -59,7 +59,7 @@ class SistemaMisiones:
                 "objetivo_y": 385,
                 "recompensa": 1500,
                 "dialogo": [
-                    ("Cek", "¡Duro! Ya dimos la vuelta por el sector. Vamos de regreso pa'l bloque."),
+                    ("Ceky", "¡Duro! Ya dimos la vuelta por el sector. Vamos de regreso pa'l bloque."),
                     ("Abrah", "Mynor anda duro hoy en ese 115, ¡vamos allá!")
                 ]
             }
@@ -96,13 +96,13 @@ class SistemaMisiones:
         if mision is not None and mision["numero"] == 1 and telefono.abierto:
             self.completar_actual(personaje=None, telefono=None)
             telefono.recibir_llamada(
-                "Cek",
+                "Ceky",
                 "Klok, ¿dónde tú estás? Baja pa' acá, que tamo' por el bloque."
             )
             dialogos.iniciar([
-                ("Cek", "Klok, ¿dónde tú estás?"),
+                ("Ceky", "Klok, ¿dónde tú estás?"),
                 ("Mynor", "Aquí en la casa, kloke?"),
-                ("Cek", "Baja pa' acá, que tamo' por el bloque."),
+                ("Ceky", "Baja pa' acá, que tamo' por el bloque."),
                 ("Mynor", "Dale, yo freno ahora.")
             ])
 
@@ -123,7 +123,7 @@ class SistemaMisiones:
             self.todas_completadas = True
             if telefono is not None:
                 telefono.recibir_mensaje(
-                    "Cek",
+                    "Ceky",
                     "Klok, cuando quieras seguimos con la vuelta del primer teteo."
                 )
 
