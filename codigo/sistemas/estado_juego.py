@@ -12,7 +12,7 @@ class EstadoJuego:
 
         # Sistema de amistades y relaciones (0 a 100)
         self.relaciones = {
-            "Ceky": {"nivel": 75, "estado": "Hermano del bloque"},
+            "Cek": {"nivel": 75, "estado": "Hermano del bloque"},
             "Abrah": {"nivel": 70, "estado": "Pana full"},
             "Kim": {"nivel": 60, "estado": "Interés romántico"}
         }
@@ -158,10 +158,10 @@ class EstadoJuego:
 
     def dibujar_hud_relaciones(self, pantalla, fuente_pequena):
         pygame.draw.rect(pantalla, (20, 24, 34), (15, 144, 495, 34), border_radius=8)
-        cek = self.relaciones["Ceky"]["nivel"]
+        cek = self.relaciones["Cek"]["nivel"]
         abrah = self.relaciones["Abrah"]["nivel"]
         kim = self.relaciones["Kim"]["nivel"]
-        txt = f"Amistades:  Ceky {cek}%  •  Abrah {abrah}%  •  Kim {kim}%   |   [F5] Guardar  [F9] Cargar"
+        txt = f"Amistades:  Cek {cek}%  •  Abrah {abrah}%  •  Kim {kim}%   |   [F5] Guardar  [F9] Cargar"
         img = fuente_pequena.render(txt, True, (200, 215, 235))
         pantalla.blit(img, (26, 152))
 
