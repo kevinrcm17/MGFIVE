@@ -23,7 +23,7 @@ MGFIVE es un videojuego de mundo abierto ambientado en República Dominicana. Te
 
 ### 3. Amigos principales
 
-**Ceky**
+**Cek**
 - Mejor amigo de Mynor.
 - Se la sabe toa'.
 - Se aconsejan, salen de fiesta y se hacen bromas.
@@ -37,7 +37,7 @@ MGFIVE es un videojuego de mundo abierto ambientado en República Dominicana. Te
 - Tiene su propia casa en Sabana Perdida y su motor.
 
 **Amistad**
-Mynor, Ceky y Abrah se reúnen en el bloque con otros panas. Pueden salir juntos en motores o en el carro de Mynor.
+Mynor, Cek y Abrah se reúnen en el bloque con otros panas. Pueden salir juntos en motores o en el carro de Mynor.
 
 ---
 
@@ -73,11 +73,11 @@ Se van juntos en el carro.
 
 ### 6. Escena de llamada en el bloque
 
-Mynor está en el bloque con Ceky, Abrah y otros panas. Suena el teléfono: es Kim.
+Mynor está en el bloque con Cek, Abrah y otros panas. Suena el teléfono: es Kim.
 
 **Kim:** «¿Dónde tú estás?»
 
-**Mynor:** «Aquí en el bloque, mami, con Ceky, Abrah y los panas».
+**Mynor:** «Aquí en el bloque, mami, con Cek, Abrah y los panas».
 
 **Kim:** «¿Y qué tú haces allá todavía? ¿Tú no piensas venir a verme?»
 
@@ -87,9 +87,9 @@ Mynor está en el bloque con Ceky, Abrah y otros panas. Suena el teléfono: es K
 
 **Mynor:** «Tú diciembre, mi niña. Ahorita te tiro».
 
-Ceky se burla:
+Cek se burla:
 
-**Ceky:** «¡Míralo ahí! ¡Lo tienen chequeao!»
+**Cek:** «¡Míralo ahí! ¡Lo tienen chequeao!»
 
 **Abrah:** «Déjalo tranquilo, loco, que él está enamorao».
 
@@ -105,7 +105,7 @@ Estas llamadas pueden ocurrir espontáneamente durante el mundo abierto, no sola
 - Aros plateados de lujo.
 - Suspensión de aire, lip delantero, faldones y difusor trasero.
 - Sunroof y equipo de música personalizado.
-- **Motores:** Mynor (Yamaha RX 115), Ceky y Abrah tienen sus propios motores, con mecánica de calibrar.
+- **Motores:** Mynor (Yamaha RX 115), Cek y Abrah tienen sus propios motores, con mecánica de calibrar.
 - Los vehículos pueden personalizarse y mejorarse.
 - Los jugadores pueden escuchar música desde sus vehículos.
 
@@ -118,7 +118,7 @@ El mundo abierto de MGFIVE representa el Gran Santo Domingo y San Juan en Repúb
 **Importante:** **Sabana Perdida** es el **primer sector de desarrollo y pruebas** donde inicia la historia y se validan las mecánicas del juego, pero **no es el mundo completo**; el objetivo es un **mundo abierto totalmente conectado** con todos los sectores aprobados.
 
 #### A. Santo Domingo Norte (Zona inicial y entorno cercano)
-- **Sabana Perdida (Sector inicial de desarrollo):** Punto de partida de Mynor, Ceky y Abrah. Incluye su trazado urbano real con la Calle 28 (casa de Mynor y colmado de la esquina), Calle 30, Hermanas Mirabal, Anacaona (Bloque del Coro), Progreso, Ma. T. Sánchez, Rp. 24, R. M. Mella, Stgo. Duarte y Av. Los Restauradores.
+- **Sabana Perdida (Sector inicial de desarrollo):** Punto de partida de Mynor, Cek y Abrah. Incluye su trazado urbano real con la Calle 28 (casa de Mynor y colmado de la esquina), Calle 30, Hermanas Mirabal, Anacaona (Bloque del Coro), Progreso, Ma. T. Sánchez, Rp. 24, R. M. Mella, Stgo. Duarte y Av. Los Restauradores.
 - **Lotes y Servicios:** Sector vecino a Sabana Perdida en Santo Domingo Norte, conectado directamente por sus vías internas y arterias principales.
 - **Cayacoa y sus calles:** Zona residencial y comercial de Santo Domingo Norte integrada en la red vial del municipio, con sus calles internas, esquinas y conexión directa hacia Sabana Perdida y las vías hacia Villa Mella.
 - **Villa Mella:** Sector clave del norte conectado por la Av. Hermanas Mirabal y la estación terminal **Mamá Tingó** (punto estratégico de conexión con el Metro de Santo Domingo y futuras rutas hacia la UASD, ITLA e Intrant).
@@ -221,7 +221,7 @@ Expresiones proporcionadas por Mynor:
 - «Hasta que salga el rubio»: seguir de fiesta hasta el amanecer.
 - «Tú diciembre»: significa «Tú dices».
 
-**Expresión entre Mynor y Ceky:**
+**Expresión entre Mynor y Cek:**
 
 «Nos montamos pila» significa que se curan, se relajan y se hacen bromas mutuamente. Es chercha amistosa.
 
@@ -239,7 +239,7 @@ Expresiones proporcionadas por Mynor:
 
 **Etapa 4:** Desarrollar actividades y experiencias (teteos, carreras, trabajos, personalización de ropa/vehículos, radio dominicana y llamadas espontáneas de Kim).
 
-**Etapa 5:** Completar la historia del Capítulo 1 y siguientes (Ceky, Abrah, Kim y su familia).
+**Etapa 5:** Completar la historia del Capítulo 1 y siguientes (Cek, Abrah, Kim y su familia).
 
 **Etapa 6:** Desarrollar los sistemas principales y el multijugador online para la primera etapa de plataformas (PC, PlayStation y Xbox).
 
@@ -291,10 +291,10 @@ La ropa y los accesorios podrán personalizarse, pero el diseño de referencia d
 
 #### 15.4 Personajes y relaciones
 
-- **Ceky** es el nombre oficial del amigo cercano de Mynor. **Abrah** es su primo y mantiene con Mynor una relación de confianza como de hermano menor.
+- **Cek** es el nombre oficial del amigo cercano de Mynor. **Abrah** es su primo y mantiene con Mynor una relación de confianza como de hermano menor.
 - **Kim** es la pareja definitiva de Mynor y el amor de su vida dentro de la historia; no será reemplazada por otra pareja.
 - Kim conserva su personalidad, autonomía, rutina y decisiones propias. Su relación con Mynor no elimina la independencia ni la vida social del protagonista.
-- Se mantienen las escenas, diálogos y dinámicas entre Mynor, Kim, Ceky y Abrah que ya fueron aprobadas.
+- Se mantienen las escenas, diálogos y dinámicas entre Mynor, Kim, Cek y Abrah que ya fueron aprobadas.
 
 #### 15.5 El cambio de vida de Mynor
 
