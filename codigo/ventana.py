@@ -8,6 +8,7 @@ from vehiculos.vehiculos import Vehiculo
 from sistemas.telefono import SistemaTelefono
 from sistemas.dialogos import SistemaDialogos
 from sistemas.estado_juego import EstadoJuego
+from sistemas.npcs_policia import SistemaNPCsYPolicia
 from misiones.misiones import SistemaMisiones
 
 pygame.init()
@@ -39,6 +40,7 @@ mynor = PersonajePrincipal(x=290, y=1255)
 telefono = SistemaTelefono()
 dialogos = SistemaDialogos()
 estado = EstadoJuego()
+npcs_policia = SistemaNPCsYPolicia()
 misiones = SistemaMisiones()
 
 # Ambos vehículos de Mynor parqueados frente a su casa en la Calle 28
@@ -123,6 +125,8 @@ while ejecutando:
         if mynor.vehiculo is None:
             mynor.actualizar(teclas, mundo)
 
+        npcs_policia.actualizar(mynor, estado)
+
     objetivo_x = mynor.vehiculo.x if mynor.vehiculo else mynor.x
     objetivo_y = mynor.vehiculo.y if mynor.vehiculo else mynor.y
 
@@ -134,6 +138,8 @@ while ejecutando:
     mundo.dibujar(pantalla, cam_x, cam_y, pequena)
     estado.dibujar_puntos_mapa(pantalla, cam_x, cam_y, pequena)
     misiones.dibujar_marcador(pantalla, cam_x, cam_y, pequena)
+
+    npcs_policia.dibujar(pantalla, cam_x, cam_y, pequena)
 
     for v in vehiculos:
         v.dibujar(pantalla, cam_x, cam_y, pequena)
@@ -180,6 +186,7 @@ while ejecutando:
 
     misiones.dibujar_hud(pantalla, fuente, pequena)
     estado.dibujar_hud_relaciones(pantalla, pequena)
+    npcs_policia.dibujar_hud_policia(pantalla, ANCHO, pequena)
 
     pygame.draw.rect(pantalla, FONDO_HUD, (15, ALTO - 42, 740, 30), border_radius=6)
     if mynor.vehiculo:
