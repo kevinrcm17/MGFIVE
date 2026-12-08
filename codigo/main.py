@@ -1,48 +1,27 @@
 from config import (
     NOMBRE_JUEGO,
     ESLOGAN,
-    PROTAGONISTA,
     VERSION,
     IDIOMA,
-    PAIS
+    PAIS,
 )
-
-from mundo.mapa import MundoMGFIVE
-from personajes.mynor import PersonajePrincipal
-from vehiculos.vehiculos import Vehiculo
-from misiones.misiones import SistemaMisiones
-from sistemas.estado_juego import EstadoJuego
 
 
 def iniciar_mgfive():
-
     print("=" * 45)
     print(NOMBRE_JUEGO)
     print(ESLOGAN)
     print("=" * 45)
 
-    print("\n=== INFORMACIÓN DEL PROYECTO ===")
-    print("Protagonista:", PROTAGONISTA)
+    print("\n=== INICIANDO EL PROYECTO ===")
     print("Versión:", VERSION)
     print("Idioma:", IDIOMA)
     print("País:", PAIS)
+    print("\nAbriendo el prototipo jugable...")
 
-    mundo = MundoMGFIVE()
-    mundo.mostrar_mundo()
-
-    personaje = PersonajePrincipal()
-    personaje.mostrar_personaje()
-
-    vehiculo = Vehiculo("Honda", "Accord 2.0", "Automóvil")
-    vehiculo.mostrar_informacion()
-
-    misiones = SistemaMisiones()
-    misiones.mostrar_misiones()
-
-    estado = EstadoJuego()
-    estado.mostrar_estado()
-
-    print("\nMGFIVE: todos los módulos están conectados.")
+    # Importar la ventana inicia el ciclo principal de Pygame.
+    # Se importa aquí para que el juego solo arranque al ejecutar main.py.
+    import ventana  # noqa: F401
 
 
 if __name__ == "__main__":
