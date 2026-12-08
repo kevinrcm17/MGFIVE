@@ -7,6 +7,7 @@ from personajes.mynor import PersonajePrincipal
 from vehiculos.vehiculos import Vehiculo
 from sistemas.telefono import SistemaTelefono
 from sistemas.dialogos import SistemaDialogos
+from sistemas.estado_juego import EstadoJuego
 from misiones.misiones import SistemaMisiones
 
 pygame.init()
@@ -28,26 +29,31 @@ fuente = pygame.font.SysFont("Arial", 19, bold=True)
 titulo = pygame.font.SysFont("Arial", 28, bold=True)
 pequena = pygame.font.SysFont("Arial", 15)
 
-
 def texto(mensaje, x, y, tipo=fuente, color=BLANCO):
     imagen = tipo.render(mensaje, True, color)
     pantalla.blit(imagen, (int(x), int(y)))
 
-
 mundo = MundoMGFIVE()
-mynor = PersonajePrincipal(x=640, y=405)
+# Mynor inicia frente a su casa en el punto A (Calle 28)
+mynor = PersonajePrincipal(x=290, y=1255)
 telefono = SistemaTelefono()
 dialogos = SistemaDialogos()
+estado = EstadoJuego()
 misiones = SistemaMisiones()
 
-# Vehículos iniciales en Sabana Perdida
+# Ambos vehículos de Mynor parqueados frente a su casa en la Calle 28
 vehiculos = [
-    Vehiculo("Honda", "Accord 2.0", "Automóvil", x=720, y=405, color=(195, 40, 45), angulo=0),
-    Vehiculo("Yamaha", "RX 115", "Motor", x=820, y=405, color=(35, 130, 210), angulo=0),
+    Vehiculo("Yamaha", "RX 115", "Motor", x=365, y=1255, color=(35, 130, 210), angulo=0),
+    Vehiculo("Honda", "Accord 2.0", "Automóvil", x=445, y=1255, color=(195, 40, 45), angulo=0),
 ]
 
 cam_x = mynor.x - ANCHO // 2
 cam_y = mynor.y - ALTO // 2
+
+def al_completar_mision():
+    misiones.completar_actual(mynor, telefono)
+    estado.subir_amistad("Cek", 5)
+    estado.subir_amistad("Abrah", 5)
 
 ejecutando = True
 
@@ -64,13 +70,20 @@ while ejecutando:
                         telefono.llamada_entrante = False
                 continue
 
-            if evento.key == pygame.K_t:
+            if evento.key == pygame.K_F5:
+                estado.guardar_partida(mynor, misiones)
+            elif evento.key == pygame.K_F9:
+                estado.cargar_partida(mynor, misiones)
+            elif evento.key == pygame.K_t:
                 telefono.alternar()
                 misiones.verificar_evento_telefono(telefono, dialogos)
             elif telefono.abierto and evento.key in (
                 pygame.K_UP, pygame.K_DOWN, pygame.K_RETURN,
                 pygame.K_TAB, pygame.K_BACKSPACE, pygame.K_ESCAPE
             ):
+                if evento.key == pygame.K_RETURN and telefono.pestana == "contactos":
+                    contacto_sel = telefono.contactos[telefono.indice_seleccion]["nombre"]
+                    estado.subir_amistad(contacto_sel, 2)
                 telefono.manejar_tecla(evento.key)
             elif evento.key == pygame.K_SPACE and mynor.vehiculo is None:
                 mynor.saltar()
@@ -79,8 +92,10 @@ while ejecutando:
                 if mision_act is not None and misiones.esta_en_objetivo(mynor.x, mynor.y):
                     dialogos.iniciar(
                         mision_act["dialogo"],
-                        al_terminar=lambda: misiones.completar_actual(mynor, telefono)
+                        al_terminar=al_completar_mision
                     )
+                elif mynor.vehiculo is None and estado.interactuar_mundo(mynor):
+                    pass
                 elif mynor.vehiculo is not None:
                     v = mynor.vehiculo
                     rad = math.radians(v.angulo + 90)
@@ -117,6 +132,7 @@ while ejecutando:
     cam_y += (objetivo_cam_y - cam_y) * 0.14
 
     mundo.dibujar(pantalla, cam_x, cam_y, pequena)
+    estado.dibujar_puntos_mapa(pantalla, cam_x, cam_y, pequena)
     misiones.dibujar_marcador(pantalla, cam_x, cam_y, pequena)
 
     for v in vehiculos:
@@ -163,6 +179,7 @@ while ejecutando:
     texto(estado_txt, 26, 48, pequena)
 
     misiones.dibujar_hud(pantalla, fuente, pequena)
+    estado.dibujar_hud_relaciones(pantalla, pequena)
 
     pygame.draw.rect(pantalla, FONDO_HUD, (15, ALTO - 42, 740, 30), border_radius=6)
     if mynor.vehiculo:
