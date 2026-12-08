@@ -5,6 +5,7 @@ import sys
 from mundo.mapa import MundoMGFIVE
 from personajes.mynor import PersonajePrincipal
 from vehiculos.vehiculos import Vehiculo
+from sistemas.telefono import SistemaTelefono
 
 pygame.init()
 
@@ -32,6 +33,7 @@ def texto(mensaje, x, y, tipo=fuente, color=BLANCO):
 
 mundo = MundoMGFIVE()
 mynor = PersonajePrincipal(x=640, y=405)
+telefono = SistemaTelefono()
 
 # Vehículos iniciales en Sabana Perdida
 vehiculos = [
@@ -50,7 +52,14 @@ while ejecutando:
         if evento.type == pygame.QUIT:
             ejecutando = False
         elif evento.type == pygame.KEYDOWN:
-            if evento.key == pygame.K_SPACE and mynor.vehiculo is None:
+            if evento.key == pygame.K_t:
+                telefono.alternar()
+            elif telefono.abierto and evento.key in (
+                pygame.K_UP, pygame.K_DOWN, pygame.K_RETURN,
+                pygame.K_TAB, pygame.K_BACKSPACE, pygame.K_ESCAPE
+            ):
+                telefono.manejar_tecla(evento.key)
+            elif evento.key == pygame.K_SPACE and mynor.vehiculo is None:
                 mynor.saltar()
             elif evento.key == pygame.K_e:
                 if mynor.vehiculo is not None:
@@ -109,6 +118,7 @@ while ejecutando:
         )
         texto(aviso, ANCHO // 2 - ancho_aviso // 2 + 12, ALTO - 78, pequena, AMARILLO)
 
+    # HUD superior e inferior
     pygame.draw.rect(pantalla, FONDO_HUD, (15, 12, 470, 62), border_radius=8)
     texto("MGFIVE", 26, 16, titulo)
     if mynor.vehiculo:
@@ -119,15 +129,18 @@ while ejecutando:
         estado_txt = f"{mundo.zona_inicial} | Estado: {mynor.estado_movimiento()}"
     texto(estado_txt, 26, 48, pequena)
 
-    pygame.draw.rect(pantalla, FONDO_HUD, (15, ALTO - 42, 670, 30), border_radius=6)
+    pygame.draw.rect(pantalla, FONDO_HUD, (15, ALTO - 42, 740, 30), border_radius=6)
     if mynor.vehiculo:
         if mynor.vehiculo.tipo.lower() == "motor":
-            controles = "CONDUCIR: WASD/FLECHAS | CALIBRAR: C | FRENO: ESPACIO | BAJAR: E"
+            controles = "CONDUCIR: WASD | CALIBRAR: C | FRENO: ESPACIO | BAJAR: E | TELÉFONO: T"
         else:
-            controles = "CONDUCIR: WASD/FLECHAS | FRENO MANO: ESPACIO | BAJAR: E"
+            controles = "CONDUCIR: WASD | FRENO: ESPACIO | BAJAR: E | TELÉFONO: T"
     else:
-        controles = "MOVER: WASD/FLECHAS | CORRER: SHIFT | SALTAR: ESPACIO | SUBIR VEHÍCULO: E"
+        controles = "MOVER: WASD | CORRER: SHIFT | SALTAR: ESPACIO | VEHÍCULO: E | TELÉFONO: T"
     texto(controles, 25, ALTO - 35, pequena)
+
+    # Dibujar teléfono (cerrado o abierto)
+    telefono.dibujar(pantalla, ANCHO, ALTO, fuente, pequena)
 
     pygame.display.flip()
     reloj.tick(60)
