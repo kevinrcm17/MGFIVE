@@ -23,7 +23,7 @@ MGFIVE es un videojuego de mundo abierto ambientado en República Dominicana. Te
 
 ### 3. Amigos principales
 
-**Cek**
+**Ceky**
 - Mejor amigo de Mynor.
 - Se la sabe toa'.
 - Se aconsejan, salen de fiesta y se hacen bromas.
@@ -37,7 +37,7 @@ MGFIVE es un videojuego de mundo abierto ambientado en República Dominicana. Te
 - Tiene su propia casa en Sabana Perdida y su motor.
 
 **Amistad**
-Mynor, Cek y Abrah se reúnen en el bloque con otros panas. Pueden salir juntos en motores o en el carro de Mynor.
+Mynor, Ceky y Abrah se reúnen en el bloque con otros panas. Pueden salir juntos en motores o en el carro de Mynor.
 
 ---
 
@@ -73,11 +73,11 @@ Se van juntos en el carro.
 
 ### 6. Escena de llamada en el bloque
 
-Mynor está en el bloque con Cek, Abrah y otros panas. Suena el teléfono: es Kim.
+Mynor está en el bloque con Ceky, Abrah y otros panas. Suena el teléfono: es Kim.
 
 **Kim:** «¿Dónde tú estás?»
 
-**Mynor:** «Aquí en el bloque, mami, con Cek, Abrah y los panas».
+**Mynor:** «Aquí en el bloque, mami, con Ceky, Abrah y los panas».
 
 **Kim:** «¿Y qué tú haces allá todavía? ¿Tú no piensas venir a verme?»
 
@@ -87,9 +87,9 @@ Mynor está en el bloque con Cek, Abrah y otros panas. Suena el teléfono: es Ki
 
 **Mynor:** «Tú diciembre, mi niña. Ahorita te tiro».
 
-Cek se burla:
+Ceky se burla:
 
-**Cek:** «¡Míralo ahí! ¡Lo tienen chequeao!»
+**Ceky:** «¡Míralo ahí! ¡Lo tienen chequeao!»
 
 **Abrah:** «Déjalo tranquilo, loco, que él está enamorao».
 
@@ -105,7 +105,7 @@ Estas llamadas pueden ocurrir espontáneamente durante el mundo abierto, no sola
 - Aros plateados de lujo.
 - Suspensión de aire, lip delantero, faldones y difusor trasero.
 - Sunroof y equipo de música personalizado.
-- **Motores:** Mynor (Yamaha RX 115), Cek y Abrah tienen sus propios motores, con mecánica de calibrar.
+- **Motores:** Mynor (Yamaha RX 115), Ceky y Abrah tienen sus propios motores, con mecánica de calibrar.
 - Los vehículos pueden personalizarse y mejorarse.
 - Los jugadores pueden escuchar música desde sus vehículos.
 
@@ -118,7 +118,7 @@ El mundo abierto de MGFIVE representa el Gran Santo Domingo y San Juan en Repúb
 **Importante:** **Sabana Perdida** es el **primer sector de desarrollo y pruebas** donde inicia la historia y se validan las mecánicas del juego, pero **no es el mundo completo**; el objetivo es un **mundo abierto totalmente conectado** con todos los sectores aprobados.
 
 #### A. Santo Domingo Norte (Zona inicial y entorno cercano)
-- **Sabana Perdida (Sector inicial de desarrollo):** Punto de partida de Mynor, Cek y Abrah. Incluye su trazado urbano real con la Calle 28 (casa de Mynor y colmado de la esquina), Calle 30, Hermanas Mirabal, Anacaona (Bloque del Coro), Progreso, Ma. T. Sánchez, Rp. 24, R. M. Mella, Stgo. Duarte y Av. Los Restauradores.
+- **Sabana Perdida (Sector inicial de desarrollo):** Punto de partida de Mynor, Ceky y Abrah. Incluye su trazado urbano real con la Calle 28 (casa de Mynor y colmado de la esquina), Calle 30, Hermanas Mirabal, Anacaona (Bloque del Coro), Progreso, Ma. T. Sánchez, Rp. 24, R. M. Mella, Stgo. Duarte y Av. Los Restauradores.
 - **Lotes y Servicios:** Sector vecino a Sabana Perdida en Santo Domingo Norte, conectado directamente por sus vías internas y arterias principales.
 - **Cayacoa y sus calles:** Zona residencial y comercial de Santo Domingo Norte integrada en la red vial del municipio, con sus calles internas, esquinas y conexión directa hacia Sabana Perdida y las vías hacia Villa Mella.
 - **Villa Mella:** Sector clave del norte conectado por la Av. Hermanas Mirabal y la estación terminal **Mamá Tingó** (punto estratégico de conexión con el Metro de Santo Domingo y futuras rutas hacia la UASD, ITLA e Intrant).
@@ -221,7 +221,7 @@ Expresiones proporcionadas por Mynor:
 - «Hasta que salga el rubio»: seguir de fiesta hasta el amanecer.
 - «Tú diciembre»: significa «Tú dices».
 
-**Expresión entre Mynor y Cek:**
+**Expresión entre Mynor y Ceky:**
 
 «Nos montamos pila» significa que se curan, se relajan y se hacen bromas mutuamente. Es chercha amistosa.
 
@@ -239,7 +239,7 @@ Expresiones proporcionadas por Mynor:
 
 **Etapa 4:** Desarrollar actividades y experiencias (teteos, carreras, trabajos, personalización de ropa/vehículos, radio dominicana y llamadas espontáneas de Kim).
 
-**Etapa 5:** Completar la historia del Capítulo 1 y siguientes (Cek, Abrah, Kim y su familia).
+**Etapa 5:** Completar la historia del Capítulo 1 y siguientes (Ceky, Abrah, Kim y su familia).
 
 **Etapa 6:** Desarrollar multijugador online y modo Battle Royale.
 
@@ -250,3 +250,66 @@ Expresiones proporcionadas por Mynor:
 ### REGLA PRINCIPAL DEL PROYECTO
 
 MGFIVE debe conservar su identidad dominicana. Los personajes, diálogos, escenas, expresiones y decisiones aprobadas por Mynor deben respetarse durante el desarrollo.
+
+---
+
+### 15. DECISIONES OFICIALES Y DEFINITIVAS DEL PROYECTO
+
+Esta sección reúne las decisiones aprobadas por el creador. Si una descripción anterior resulta ambigua o contradice esta sección, prevalece esta sección. No se deben inventar cambios ni sustituir decisiones aprobadas.
+
+#### 15.1 Identidad y objetivo visual
+
+- El nombre oficial es **MGFIVE** y el eslogan principal es **HACIENDO VUELTA POR EL DISTRITO**.
+- HVPED es una identidad secundaria; no reemplaza el nombre MGFIVE.
+- El juego debe tener identidad dominicana propia y ser una obra original. Los juegos de mundo abierto de alta calidad pueden servir como referencia de ambición y calidad, pero MGFIVE no copiará sus mapas, personajes, historias ni elementos protegidos.
+- La meta final es un mundo abierto 3D realista de alta calidad, en tercera persona, con exploración libre y presentación cinematográfica.
+- **Unreal Engine 5** es la tecnología objetivo prevista para la versión 3D definitiva. **No utilizar Unity.**
+- Python + Pygame es únicamente la base de prototipado y aprendizaje actual; no define los gráficos ni el motor final.
+
+#### 15.2 Plataformas y orden de desarrollo
+
+1. Primero: PC, PlayStation y Xbox.
+2. Después: adaptación para Android y iPhone.
+3. La adaptación móvil podrá incluir el modo Battle Royale previsto.
+
+La versión de PC y consolas será la referencia de mayor calidad gráfica. La adaptación móvil se optimizará para sus dispositivos sin cambiar la identidad del juego.
+
+#### 15.3 Diseño definitivo de Mynor
+
+Mynor es el protagonista y el centro de la experiencia. Su apariencia de referencia aprobada es:
+- Piel marrón oliva algo clara.
+- Trenzas y gorra negra colocada hacia atrás.
+- Aretes brillantes.
+- Barba y bigote sutiles.
+- Tatuaje de corona en el cuello y tatuajes en los brazos.
+- Cadenas plateadas, con un dije que lleva las letras **MG**.
+- Ropa urbana holgada, de inspiración noventera/estilo Tupac, sin apariencia infantil.
+
+La ropa y los accesorios podrán personalizarse, pero el diseño de referencia debe conservar estos rasgos.
+
+#### 15.4 Personajes y relaciones
+
+- **Ceky** es el nombre oficial del amigo cercano de Mynor. **Abrah** es su primo y mantiene con Mynor una relación de confianza como de hermano menor.
+- **Kim** es la pareja definitiva de Mynor y el amor de su vida dentro de la historia; no será reemplazada por otra pareja.
+- Kim conserva su personalidad, autonomía, rutina y decisiones propias. Su relación con Mynor no elimina la independencia ni la vida social del protagonista.
+- Se mantienen las escenas, diálogos y dinámicas entre Mynor, Kim, Ceky y Abrah que ya fueron aprobadas.
+
+#### 15.5 El cambio de vida de Mynor
+
+Después del arresto y de la conversación decisiva con Kim, Mynor deja definitivamente los atracos y no vuelve a participar en ellos. Esto no significa que abandone su barrio, sus amigos, sus motores, su Accord, las fiestas, los teteos ni la exploración de la ciudad. El jugador conserva libertad para vivir su vida y disfrutar de actividades legales y sociales.
+
+#### 15.6 Geografía y punto exacto del Bloque del Coro
+
+- Sabana Perdida es el punto de inicio y una zona prioritaria, pero no representa la totalidad del mapa.
+- El mundo debe expandirse e integrar los sectores y lugares dominicanos aprobados en esta documentación.
+- El punto de encuentro del **Bloque del Coro** queda fijado en el área sombreada en rojo que el creador señaló en su captura de Google Maps: en la zona de **Cayacoa**, al este de la calle **R. M. Mella** y al norte de la referencia **“Cayacoa”** que aparece en el mapa.
+- Esa marca visual es la referencia definitiva. No desplazar el punto a otro tramo de la calle Caonabo ni escoger una ubicación aproximada distinta.
+- La ubicación de la casa de Mynor y la ubicación del Bloque del Coro son referencias distintas; no confundirlas.
+
+#### 15.7 Experimento móvil separado
+
+El archivo `index.html` contiene un experimento independiente en HTML5 Canvas/JavaScript. Se conserva como referencia para una posible versión móvil futura. No se mezcla con el proyecto principal Python + Pygame ni se considera el juego final.
+
+#### 15.8 Regla de fidelidad
+
+Antes de implementar una característica, se debe comprobar que respeta las decisiones aprobadas. No cambiar nombres, relaciones, ubicaciones, plataformas, historia ni diseño del protagonista por iniciativa propia. Si falta un dato esencial, se debe revisar el historial y la documentación antes de preguntarle de nuevo al creador.
