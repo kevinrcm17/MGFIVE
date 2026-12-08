@@ -124,7 +124,7 @@ class MundoMGFIVE:
         pygame.draw.rect(pantalla, self.color_blanco, bloque_pantalla, 3)
 
         t1 = fuente_pequena.render("BLOQUE DEL CORO", True, self.color_blanco)
-        t2 = fuente_pequena.render("Mynor - Ceky - Abrah", True, self.color_blanco)
+        t2 = fuente_pequena.render("Mynor - Cek - Abrah", True, self.color_blanco)
         pantalla.blit(t1, (bloque_pantalla.x + 8, bloque_pantalla.y + 10))
         pantalla.blit(t2, (bloque_pantalla.x + 8, bloque_pantalla.y + 34))
 
