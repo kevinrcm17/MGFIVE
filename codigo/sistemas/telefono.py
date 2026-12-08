@@ -18,7 +18,7 @@ class SistemaTelefono:
         # Contactos principales de MGFIVE
         self.contactos = [
             {
-                "nombre": "Ceky",
+                "nombre": "Cek",
                 "estado": "En Sabana Perdida",
                 "respuesta": "Klk Mynor, estamos aquí en el Bloque del Coro con Abrah. Caile cuando puedas."
             },
@@ -37,7 +37,7 @@ class SistemaTelefono:
         # Bandeja de mensajes iniciales
         self.mensajes = [
             {
-                "remitente": "Ceky",
+                "remitente": "Cek",
                 "texto": "Manito, arranca pal Bloque del Coro en la Anacaona que tenemos vuelta.",
                 "leido": False
             },
@@ -48,7 +48,7 @@ class SistemaTelefono:
             },
             {
                 "remitente": "Abrah",
-                "texto": "Llegué al bloque hace un rato, Ceky te está esperando.",
+                "texto": "Llegué al bloque hace un rato, Cek te está esperando.",
                 "leido": True
             }
         ]
