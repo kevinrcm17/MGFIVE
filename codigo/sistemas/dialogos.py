@@ -63,7 +63,7 @@ class SistemaDialogos:
 
         colores_hablante = {
             "Mynor": (70, 145, 245),
-            "Cek": (220, 65, 65),
+            "Ceky": (220, 65, 65),
             "Abrah": (65, 185, 120),
             "Kim": (215, 95, 175),
         }
