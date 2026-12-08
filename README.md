@@ -10,7 +10,7 @@ Crear una experiencia de mundo abierto en tercera persona, con gráficos 3D real
 
 ## Protagonista e historia
 
-El protagonista es **Mynor**, de Sabana Perdida. Su historia incluye a Kim, su pareja definitiva, y a sus amigos Ceky y Abrah. Después de los acontecimientos que lo llevan a prisión, Mynor decide dejar definitivamente los atracos, sin abandonar su barrio, sus amistades, su independencia ni su vida social.
+El protagonista es **Mynor**, de Sabana Perdida. Su historia incluye a Kim, su pareja definitiva, y a sus amigos Cek y Abrah. Después de los acontecimientos que lo llevan a prisión, Mynor decide dejar definitivamente los atracos, sin abandonar su barrio, sus amistades, su independencia ni su vida social.
 
 ## Mundo
 
