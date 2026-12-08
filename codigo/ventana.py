@@ -264,7 +264,7 @@ while ejecutando:
     pygame.draw.rect(pantalla, BLANCO, (810, 145, 145, 55), 3)
 
     texto("BLOQUE DEL CORO", 812, 155, pequena)
-    texto("Mynor - Ceky - Abrah", 812, 177, pequena)
+    texto("Mynor - Cek - Abrah", 812, 177, pequena)
 
     dibujar_mynor(jugador_x, jugador_y)
 

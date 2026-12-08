@@ -16,7 +16,7 @@ MGFIVE es un videojuego de mundo abierto ambientado en República Dominicana. Te
 
 ### 3. Amigos principales
 
-**Ceky**
+**Cek**
 - Mejor amigo de Mynor.
 - Se la sabe toa'.
 - Se aconsejan, salen de fiesta y se hacen bromas.
@@ -30,7 +30,7 @@ MGFIVE es un videojuego de mundo abierto ambientado en República Dominicana. Te
 - Tiene su propia casa en Sabana Perdida y su motor.
 
 **Amistad**
-Mynor, Ceky y Abrah se reúnen en el bloque con otros panas. Pueden salir juntos en motores o en el carro de Mynor.
+Mynor, Cek y Abrah se reúnen en el bloque con otros panas. Pueden salir juntos en motores o en el carro de Mynor.
 
 ### 4. Kim: relación amorosa
 
@@ -60,11 +60,11 @@ Se van juntos en el carro.
 
 ### 6. Escena de llamada en el bloque
 
-Mynor está en el bloque con Ceky, Abrah y otros panas. Suena el teléfono: es Kim.
+Mynor está en el bloque con Cek, Abrah y otros panas. Suena el teléfono: es Kim.
 
 **Kim:** «¿Dónde tú estás?»
 
-**Mynor:** «Aquí en el bloque, mami, con Ceky, Abrah y los panas».
+**Mynor:** «Aquí en el bloque, mami, con Cek, Abrah y los panas».
 
 **Kim:** «¿Y qué tú haces allá todavía? ¿Tú no piensas venir a verme?»
 
@@ -74,9 +74,9 @@ Mynor está en el bloque con Ceky, Abrah y otros panas. Suena el teléfono: es K
 
 **Mynor:** «Tú diciembre, mi niña. Ahorita te tiro».
 
-Ceky se burla:
+Cek se burla:
 
-**Ceky:** «¡Míralo ahí! ¡Lo tienen chequeao!»
+**Cek:** «¡Míralo ahí! ¡Lo tienen chequeao!»
 
 **Abrah:** «Déjalo tranquilo, loco, que él está enamorao».
 
@@ -90,7 +90,7 @@ Estas llamadas pueden ocurrir espontáneamente durante el mundo abierto, no sola
 - Aros plateados de lujo.
 - Suspensión de aire, lip delantero, faldones y difusor trasero.
 - Sunroof y equipo de música personalizado.
-- Mynor, Ceky y Abrah tienen sus propios motores.
+- Mynor, Cek y Abrah tienen sus propios motores.
 - Los vehículos pueden personalizarse y mejorarse.
 - Los jugadores pueden escuchar música desde sus vehículos.
 
@@ -180,7 +180,7 @@ Expresiones proporcionadas por Mynor:
 - «Hasta que salga el rubio»: seguir de fiesta hasta el amanecer.
 - «Tú diciembre»: significa «Tú dices».
 
-**Expresión entre Mynor y Ceky:**
+**Expresión entre Mynor y Cek:**
 
 «Nos montamos pila» significa que se curan, se relajan y se hacen bromas mutuamente. Es chercha amistosa.
 
@@ -194,7 +194,7 @@ Expresiones proporcionadas por Mynor:
 
 **Etapa 3:** Añadir edificios, interiores y personajes secundarios.
 
-**Etapa 4:** Crear misiones, historia, Kim, Ceky y Abrah.
+**Etapa 4:** Crear misiones, historia, Kim, Cek y Abrah.
 
 **Etapa 5:** Expandir el mapa y los sistemas de la ciudad, incluyendo Piantini y San Juan.
 
