@@ -1,8 +1,10 @@
+import math
 import pygame
 import sys
 
 from mundo.mapa import MundoMGFIVE
 from personajes.mynor import PersonajePrincipal
+from vehiculos.vehiculos import Vehiculo
 
 pygame.init()
 
@@ -15,6 +17,7 @@ pygame.display.set_caption("MGFIVE - Sabana Perdida")
 reloj = pygame.time.Clock()
 
 BLANCO = (245, 245, 245)
+AMARILLO = (255, 220, 90)
 FONDO_HUD = (20, 24, 34)
 
 fuente = pygame.font.SysFont("Arial", 19, bold=True)
@@ -30,7 +33,12 @@ def texto(mensaje, x, y, tipo=fuente, color=BLANCO):
 mundo = MundoMGFIVE()
 mynor = PersonajePrincipal(x=640, y=405)
 
-# Cámara inicial centrada en Mynor
+# Vehículos iniciales en Sabana Perdida
+vehiculos = [
+    Vehiculo("Honda", "Accord 2.0", "Automóvil", x=720, y=405, color=(195, 40, 45), angulo=0),
+    Vehiculo("Yamaha", "RX 115", "Motor", x=820, y=405, color=(35, 130, 210), angulo=0),
+]
+
 cam_x = mynor.x - ANCHO // 2
 cam_y = mynor.y - ALTO // 2
 
@@ -42,35 +50,84 @@ while ejecutando:
         if evento.type == pygame.QUIT:
             ejecutando = False
         elif evento.type == pygame.KEYDOWN:
-            if evento.key == pygame.K_SPACE:
+            if evento.key == pygame.K_SPACE and mynor.vehiculo is None:
                 mynor.saltar()
+            elif evento.key == pygame.K_e:
+                if mynor.vehiculo is not None:
+                    v = mynor.vehiculo
+                    rad = math.radians(v.angulo + 90)
+                    salida_x = max(30, min(mundo.ancho - 30, v.x + math.cos(rad) * 38))
+                    salida_y = max(55, min(mundo.alto - 40, v.y + math.sin(rad) * 38))
+                    mynor.x = salida_x
+                    mynor.y = salida_y
+                    v.conductor = None
+                    mynor.vehiculo = None
+                else:
+                    for v in vehiculos:
+                        if v.esta_cerca(mynor.x, mynor.y):
+                            mynor.vehiculo = v
+                            v.conductor = mynor
+                            mynor.en_aire = False
+                            mynor.z = 0.0
+                            break
 
     teclas = pygame.key.get_pressed()
-    mynor.actualizar(teclas, mundo)
 
-    # Seguimiento suave de la cámara dentro de los límites del mapa
-    objetivo_cam_x = max(0, min(mundo.ancho - ANCHO, mynor.x - ANCHO // 2))
-    objetivo_cam_y = max(0, min(mundo.alto - ALTO, mynor.y - ALTO // 2))
+    for v in vehiculos:
+        v.actualizar(teclas, mundo)
+
+    if mynor.vehiculo is None:
+        mynor.actualizar(teclas, mundo)
+
+    objetivo_x = mynor.vehiculo.x if mynor.vehiculo else mynor.x
+    objetivo_y = mynor.vehiculo.y if mynor.vehiculo else mynor.y
+
+    objetivo_cam_x = max(0, min(mundo.ancho - ANCHO, objetivo_x - ANCHO // 2))
+    objetivo_cam_y = max(0, min(mundo.alto - ALTO, objetivo_y - ALTO // 2))
     cam_x += (objetivo_cam_x - cam_x) * 0.14
     cam_y += (objetivo_cam_y - cam_y) * 0.14
 
-    # Dibujar mundo y personaje con desplazamiento de cámara
     mundo.dibujar(pantalla, cam_x, cam_y, pequena)
-    mynor.dibujar(pantalla, cam_x, cam_y, pequena)
+    for v in vehiculos:
+        v.dibujar(pantalla, cam_x, cam_y, pequena)
 
-    # HUD superior e inferior
-    pygame.draw.rect(pantalla, FONDO_HUD, (15, 12, 330, 62), border_radius=8)
+    vehiculo_cercano = None
+    if mynor.vehiculo is None:
+        mynor.dibujar(pantalla, cam_x, cam_y, pequena)
+        for v in vehiculos:
+            if v.esta_cerca(mynor.x, mynor.y):
+                vehiculo_cercano = v
+                break
+
+    if vehiculo_cercano is not None:
+        aviso = f"Presiona E para subir a: {vehiculo_cercano.nombre_completo()} ({vehiculo_cercano.tipo})"
+        ancho_aviso = pequena.size(aviso)[0] + 24
+        pygame.draw.rect(
+            pantalla, FONDO_HUD,
+            (ANCHO // 2 - ancho_aviso // 2, ALTO - 85, ancho_aviso, 32),
+            border_radius=6
+        )
+        texto(aviso, ANCHO // 2 - ancho_aviso // 2 + 12, ALTO - 78, pequena, AMARILLO)
+
+    pygame.draw.rect(pantalla, FONDO_HUD, (15, 12, 470, 62), border_radius=8)
     texto("MGFIVE", 26, 16, titulo)
-    texto(
-        f"{mundo.zona_inicial} | Estado: {mynor.estado_movimiento()}",
-        26, 48, pequena
-    )
+    if mynor.vehiculo:
+        vel_kmh = int(abs(mynor.vehiculo.velocidad) * 12)
+        extra = " | CALIBRANDO" if mynor.vehiculo.calibrando else ""
+        estado_txt = f"Conduciendo: {mynor.vehiculo.nombre_completo()} ({vel_kmh} km/h){extra}"
+    else:
+        estado_txt = f"{mundo.zona_inicial} | Estado: {mynor.estado_movimiento()}"
+    texto(estado_txt, 26, 48, pequena)
 
-    pygame.draw.rect(pantalla, FONDO_HUD, (15, ALTO - 42, 470, 30), border_radius=6)
-    texto(
-        "MOVER: WASD/FLECHAS | CORRER: SHIFT | SALTAR: ESPACIO",
-        25, ALTO - 35, pequena
-    )
+    pygame.draw.rect(pantalla, FONDO_HUD, (15, ALTO - 42, 670, 30), border_radius=6)
+    if mynor.vehiculo:
+        if mynor.vehiculo.tipo.lower() == "motor":
+            controles = "CONDUCIR: WASD/FLECHAS | CALIBRAR: C | FRENO: ESPACIO | BAJAR: E"
+        else:
+            controles = "CONDUCIR: WASD/FLECHAS | FRENO MANO: ESPACIO | BAJAR: E"
+    else:
+        controles = "MOVER: WASD/FLECHAS | CORRER: SHIFT | SALTAR: ESPACIO | SUBIR VEHÍCULO: E"
+    texto(controles, 25, ALTO - 35, pequena)
 
     pygame.display.flip()
     reloj.tick(60)
