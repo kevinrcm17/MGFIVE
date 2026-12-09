@@ -1,0 +1,25 @@
+{
+    "x": 676.1841845922853,
+    "y": 1508.1841845922836,
+    "dinero": 0,
+    "indice_mision": 0,
+    "todas_completadas": false,
+    "relaciones": {
+        "Cek": {
+            "nivel": 75,
+            "estado": "Hermano del bloque"
+        },
+        "Abrah": {
+            "nivel": 70,
+            "estado": "Pana full"
+        },
+        "Kim": {
+            "nivel": 60,
+            "estado": "Interés romántico"
+        }
+    },
+    "propiedades_compradas": [
+        true,
+        false
+    ]
+}
