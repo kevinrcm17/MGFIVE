@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101512">
+<title>MGFIVE — Haciendo vuelta por el distrito</title>
+<style>
+:root{--bg:#0b100e;--panel:#151d19;--line:#29372f;--text:#f4f5ef;--muted:#aab6aa;--lime:#c5ef63;--red:#e74a4a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif;line-height:1.55}
+a{color:inherit}header{position:sticky;top:0;z-index:5;background:#0b100eea;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:13px max(5vw,20px);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{font-weight:950;letter-spacing:2px;font-size:1.35rem}.logo b{color:var(--lime)}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-size:.88rem}
+.hero{min-height:78vh;padding:90px max(7vw,22px) 65px;display:flex;align-items:center;background:radial-gradient(ellipse at 80% 25%,#36502c55,transparent 42%),linear-gradient(125deg,#101a15,#0b100e 65%)}
+.hero-inner{max-width:850px}.eyebrow{color:var(--lime);font-weight:800;letter-spacing:3px;font-size:.78rem}.hero h1{font-size:clamp(3.6rem,12vw,8rem);line-height:.88;margin:20px 0;letter-spacing:-.07em}.hero h1 span{color:var(--lime)}.hero p{font-size:clamp(1.05rem,2vw,1.3rem);color:#c3cec3;max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 19px;border-radius:9px;background:var(--lime);color:#11170f;text-decoration:none;font-weight:850}.btn.alt{background:transparent;color:var(--text);border:1px solid #637264}
+section{padding:72px max(7vw,22px)}.section-head{max-width:760px;margin-bottom:28px}.kicker{color:var(--lime);font-weight:800;font-size:.75rem;letter-spacing:2px}.section-head h2{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;margin:9px 0 12px}.section-head p,.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:22px}.card h3{margin:7px 0}.card p{color:var(--muted);margin:0}.symbol{font-size:1.7rem}.dark{background:#101713}.map{background:linear-gradient(135deg,#1d2c22,#101713);border:1px solid var(--line);border-radius:18px;padding:25px;display:grid;grid-template-columns:1fr 1fr;gap:24px}.map h3{margin-top:0}.taglist{display:flex;flex-wrap:wrap;gap:8px}.tag{border:1px solid #455749;border-radius:999px;padding:7px 11px;color:#dce7da;font-size:.9rem}.timeline{border-left:2px solid #536b43;padding-left:20px;margin-left:8px}.step{margin:0 0 22px}.step b{color:var(--lime)}.notice{border:1px solid #5d6639;background:#1b2416;border-radius:12px;padding:18px;color:#dbe8c8;margin-top:22px}.footer{border-top:1px solid var(--line);padding:30px max(7vw,22px);color:var(--muted);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){nav{display:none}.grid{grid-template-columns:1fr}.map{grid-template-columns:1fr}.hero{min-height:70vh;padding-top:65px}section{padding-top:55px;padding-bottom:55px}}
+</style></head>
+<body>
+<header><div class="logo">MG<b>FIVE</b></div><nav><a href="#mundo">EL MUNDO</a><a href="#personajes">PERSONAJES</a><a href="#historia">HISTORIA</a><a href="#juego">EL JUEGO</a></nav></header>
+<main>
+<div class="hero"><div class="hero-inner"><div class="eyebrow">REPÚBLICA DOMINICANA · MUNDO ABIERTO</div><h1>MG<span>FIVE</span></h1><div class="eyebrow">HACIENDO VUELTA POR EL DISTRITO</div><p>Una ciudad con vida propia. Barrios reconocibles, amistades reales, motores, música, historias y libertad para recorrer Santo Domingo a tu manera.</p><div class="actions"><a class="btn" href="#mundo">EXPLORAR EL UNIVERSO</a><a class="btn alt" href="https://github.com/kevinrcm17/MGFIVE">VER PROYECTO EN GITHUB ↗</a></div></div></div>
+<section id="mundo"><div class="section-head"><div class="kicker">EL MAPA</div><h2>El distrito es solo el comienzo.</h2><p>Un mundo abierto conectado inspirado en lugares de República Dominicana. Sabana Perdida es el punto de partida, no el límite del mapa.</p></div>
+<div class="map"><div><h3>Zona norte · donde comienza todo</h3><div class="taglist"><span class="tag">Sabana Perdida</span><span class="tag">Lotes y Servicios</span><span class="tag">Cayacoa</span><span class="tag">Villa Mella</span><span class="tag">Charles de Gaulle</span></div><p class="muted">Calles, colmados, casas, esquinas, motores y el coro del bloque. La vida de Mynor empieza aquí.</p></div><div><h3>La ciudad se expande</h3><div class="taglist"><span class="tag">Los Mina</span><span class="tag">Ciudad Juan Bosch</span><span class="tag">Piantini</span><span class="tag">Villa Juana</span><span class="tag">Herrera</span><span class="tag">Zona Colonial</span><span class="tag">Malecón</span><span class="tag">Boca Chica</span><span class="tag">San Juan</span></div><p class="muted">Avenidas, zonas exclusivas, costa, rutas largas y conexiones de transporte como el Metro y el Teleférico.</p></div></div></section>
+<section class="dark" id="personajes"><div class="section-head"><div class="kicker">LOS PERSONAJES</div><h2>La calle tiene nombres e historias.</h2><p>Los personajes tienen personalidad, relaciones, rutinas y decisiones propias.</p></div><div class="grid">
+<article class="card"><div class="symbol">🧢</div><h3>Mynor</h3><p>Protagonista. De Sabana Perdida: tranquilo, inteligente, ambicioso, callejero y bromista con sus panas. Quiere progresar sin perder su esencia.</p></article>
+<article class="card"><div class="symbol">🤜🤛</div><h3>Cek</h3><p>El mejor amigo de Mynor. Siempre aparece para una vuelta, una chercha o un consejo. Tiene su casa y su motor.</p></article>
+<article class="card"><div class="symbol">🏍️</div><h3>Abrah</h3><p>Primo de Mynor, con una relación de hermanos. Lo admira, lo acompaña y comparte sus aventuras con Cek.</p></article>
+<article class="card"><div class="symbol">❤️</div><h3>Kim</h3><p>El amor de la vida de Mynor. Tiene carácter, autonomía y una historia familiar en Piantini. Su relación evoluciona durante la campaña.</p></article>
+<article class="card"><div class="symbol">🏘️</div><h3>Los panas del bloque</h3><p>El bloque es un lugar vivo: casas, vecinos, coro, conversaciones y encuentros. La gente no existe solamente cuando Mynor la mira.</p></article>
+<article class="card"><div class="symbol">🚓</div><h3>La ciudad viva</h3><p>NPC con horarios, destinos, trabajos, amistades, conflictos y reacciones. La ciudad continúa su rutina aunque Mynor esté lejos.</p></article>
+</div></section>
+<section id="historia"><div class="section-head"><div class="kicker">LA CAMPAÑA</div><h2>Una historia de barrio, amistad y progreso.</h2><p>La vida de Mynor cambia, pero él no deja de ser quien es.</p></div><div class="timeline">
+<div class="step"><b>01 · La vida en Sabana Perdida</b><div>Conocer la casa, las calles, el colmado y el entorno de Mynor.</div></div>
+<div class="step"><b>02 · El bloque y los panas</b><div>Compartir con Cek, Abrah y el coro. Motores, chercha y vueltas por el distrito.</div></div>
+<div class="step"><b>03 · El encuentro con Kim</b><div>Una relación que crece entre llamadas, salidas, cariño y dificultades familiares.</div></div>
+<div class="step"><b>04 · Problemas y decisiones</b><div>Un arresto marca un antes y un después. Mynor decide dejar los atracos.</div></div>
+<div class="step"><b>05 · Cambiar de camino, no de esencia</b><div>Seguir disfrutando de sus amigos, la ciudad y la vida mientras construye un futuro con Kim.</div></div>
+</div></section>
+<section class="dark" id="juego"><div class="section-head"><div class="kicker">LA EXPERIENCIA</div><h2>No es solo completar misiones.</h2><p>La idea es sentir que Santo Domingo sigue vivo incluso cuando no estás haciendo una misión.</p></div><div class="grid">
+<div class="card"><h3>🚘 Vehículos</h3><p>El Honda Accord 2.0 negro de Mynor, motores, personalización, mejoras y música en los recorridos.</p></div>
+<div class="card"><h3>📱 Teléfono</h3><p>Llamadas, mensajes y encuentros espontáneos con Cek, Abrah y Kim.</p></div>
+<div class="card"><h3>🌆 Libertad</h3><p>Explorar, trabajar, comprar propiedades, visitar negocios, salir de fiesta y descubrir sectores.</p></div>
+<div class="card"><h3>🎮 Modos</h3><p>Campaña individual sin conexión como base, con multijugador y Battle Royale contemplados en la visión.</p></div>
+<div class="card"><h3>🎵 Ambiente</h3><p>Dembow, trap, bachata y salsa, con identidad y ambiente dominicanos.</p></div>
+<div class="card"><h3>🖥️ Tecnología</h3><p>El prototipo actual sirve para probar lógica y sistemas. La visión final es un mundo 3D realista de alta calidad.</p></div>
+</div><div class="notice"><b>Estado del proyecto:</b> MGFIVE está en desarrollo. Esta página presenta la visión, la historia y el mundo planeado; no representa una versión final ni afirma que todas las funciones ya estén implementadas.</div></section>
+</main>
+<footer><strong>MGFIVE · HACIENDO VUELTA POR EL DISTRITO 🇩🇴</strong><span>Proyecto original · República Dominicana</span></footer>
+</body></html>
